@@ -139,5 +139,5 @@ specxy/
 ---
 
 <div align="center">
-<sub><a href="https://www.omkarpatil.in">Omkar Patil</a>, founder of Specxy (2022) · now building <a href="https://github.com/omkarpatilswork/ez-bill1">EZZ BILL</a></sub>
+<sub><a href="https://www.omkarpatil.in">Omkar Patil</a>, founder of Specxy (2022) · <a href="https://github.com/omkarpatilswork">see what I am building now</a></sub>
 </div>
